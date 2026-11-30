@@ -17,7 +17,7 @@ RAG Chatbots  ──►  Agentic AI Workflows  ──►  Microsoft Fabric Migra
 
 ### Current Focus Areas
 - 🤖 **Enterprise Agentic AI** — Multi-agent workflows, LangGraph, CrewAI, human-in-the-loop design
-- 🏗️ **Microsoft Fabric** — Data migration governance, OneLake strategy, DP-600 (in progress)
+- 🏗️ **Microsoft Fabric** — Data migration governance, OneLake strategy, DP-700
 - 🔐 **AI Governance** — NIST AI RMF, Responsible AI frameworks, EU AI Act compliance
 - 💊 **Healthcare + Financial Services AI** — HIPAA-compliant AI programs, EHR data integration
 
